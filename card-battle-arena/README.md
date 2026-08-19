@@ -2,7 +2,7 @@
 
 A real-time multiplayer card battle game built with React + Vite (frontend) and FastAPI (backend).
 
-## Features ✨
+## Features 
 
 - **15 Unique Cards** with different Attack, Defense, and Energy stats
 - **Turn-Based Combat** system with AI opponent
@@ -13,7 +13,7 @@ A real-time multiplayer card battle game built with React + Vite (frontend) and 
 - **Game Log** showing last 5 actions
 - **Winner Detection** with Game Over modal
 
-## Cards Included 🃏
+## Cards Included 
 
 - 🐉 Fire Dragon
 - 🧙 Ice Wizard
@@ -44,7 +44,7 @@ A real-time multiplayer card battle game built with React + Vite (frontend) and 
 - WebSocket (server)
 - Python 3.10+
 
-## Installation 📦
+## Installation 
 
 ### Frontend Setup
 ```bash
@@ -65,7 +65,7 @@ python -m uvicorn main:app --reload
 Backend runs on: `http://localhost:8000`
 WebSocket: `ws://localhost:8000/ws`
 
-## How to Play 🎮
+## How to Play 
 
 1. Open `http://localhost:5173` in your browser
 2. Click on a card to play it
@@ -74,7 +74,7 @@ WebSocket: `ws://localhost:8000/ws`
 5. Game ends when either player HP reaches 0
 6. Click "New Game" to reset
 
-## Game Mechanics ⚙️
+## Game Mechanics 
 
 - Each player starts with **100 HP**
 - Each turn grants **10 energy** (max 10)
@@ -83,20 +83,7 @@ WebSocket: `ws://localhost:8000/ws`
 - AI opponent plays **random cards**
 - Game ends when **HP ≤ 0**
 
-## Deployment 🚀
-
-### Frontend (Vercel/Netlify)
-1. Push code to GitHub
-2. Connect Vercel/Netlify to your repo
-3. Deploy automatically
-
-### Backend (Render/Railway)
-1. Create account on Render.com
-2. New Web Service → Select GitHub repo
-3. Set start command: `uvicorn main:app --host 0.0.0.0`
-4. Deploy
-
-## Environment Variables 🔐
+## Environment Variables 
 
 Create `.env` file in backend:
 ```
@@ -128,7 +115,7 @@ card-battle-arena/
 └── README.md
 ```
 
-## API Endpoints 🔌
+## API Endpoints 
 
 ### REST
 - `GET /` - Server status
@@ -146,7 +133,7 @@ card-battle-arena/
 }
 ```
 
-## License 📜
+## License 
 
 Free to use and modify!
 
