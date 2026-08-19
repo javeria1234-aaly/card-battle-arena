@@ -31,7 +31,7 @@ A real-time multiplayer card battle game built with React + Vite (frontend) and 
 - 😈 Demon Lord
 - 👼 Angel Guardian
 
-## Tech Stack 🛠️
+## Tech Stack 
 
 ### Frontend
 - React 19.2.8
